@@ -6,6 +6,7 @@
   "status": "Repo de prueba",
   "role": "Prueba del sistema automático",
   "stack": ["Node", "GitHub API"],
+  "desc": "Repositorio de prueba para comprobar que el portfolio recoge solo los proyectos con el topic portfolio y una ficha válida.",
   "links": [{ "label": "Ver ficha", "url": "https://github.com/uve11/portfolio-prueba/blob/main/portfolio/ficha.json" }]
 ,
   "shots": ["1.webp", "2.webp"]
